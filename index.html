@@ -13,12 +13,13 @@
             my_location
         </span>
 
-        <select class="city-select">
-            <option>اختر المنطقة | حمص، سوريا</option>
-            <option>اختر المنطقة | حماة، سوريا</option>
-            <option>اختر المنطقة | دمشق، سوريا</option>
-            <option>اختر المنطقة | درعا، سوريا</option>
-        </select>
+        <input type="text" class="city-select" id="city-select" list="cities-list" placeholder="اختر المنطقة أو اكتب مدينة...">
+        <datalist id="cities-list">
+            <option> حمص | سوريا</option>
+            <option> حماة | سوريا</option>
+            <option> دمشق | سوريا</option>
+            <option> درعا | سوريا</option>
+        </datalist>
 
         <span class="material-symbols-outlined">
             location_on
