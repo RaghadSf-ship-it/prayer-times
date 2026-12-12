@@ -1,5 +1,7 @@
 :root{
     --colorborder: #C5A059;
+    --hover: rgba(212, 175, 55, 0.2);
+    --font-color: #ffffff;
 }
 *{
     margin: 0px;
@@ -31,14 +33,14 @@ header {
     border:0px;
     border-radius: 10px;
     background-color: transparent;
-    color: #ffffff;
+    color: var(--font-color);
     outline: none;
 }
 .city-select::placeholder {
-    color:#ffffff;
+    color: var(--font-color);
 }
 .material-symbols-outlined {
-    color:#ffffff;
+    color: var(--font-color);
     position: relative;
     top:5px;
 }
@@ -63,7 +65,7 @@ main p {
     border: 2px solid var(--colorborder);
     border-radius: 20px;
     padding: 15px;
-    color:#ffffff;
+    color: var(--font-color);
     font-size: 18px;
     display: flex;
     justify-content: center;
@@ -78,7 +80,7 @@ main p {
     color: #f3e5c2;
 }
 .prayer-box:hover {
-    background: rgba(212, 175, 55, 0.2);
+    background: var(--hover);
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(212, 175, 55, 0.3);
+    box-shadow: 0 6px 20px var(--hover);
 }
